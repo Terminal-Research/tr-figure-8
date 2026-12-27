@@ -1,0 +1,23 @@
+aion:
+  agents:
+    figure-8:
+      path: "figure_eight.agent:build_graph"
+      name: "Figure Eight"
+      version: "1.0.0"
+      description: "Ask about Figure Eight and get help with skating, scoring, controls, daily runs, duels and credits."
+      input_modes: ["text"]
+      output_modes: ["text"]
+      configuration:
+        model:
+          type: llm
+          default: "deepseek/deepseek-v4.1-flash-1214"
+          description: "Model for answering game questions from the bundled guide."
+      skills:
+        - id: game-guide
+          name: "Figure Eight guide"
+          description: "Explain the rules, give control tips and credit the original developers."
+          tags: ["game", "guide", "figure-8"]
+          examples:
+            - "How do I get back above the ice?"
+            - "How do I steer on a phone?"
+            - "Who made this game and where is it on GitHub?"
