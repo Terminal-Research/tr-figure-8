@@ -4,7 +4,9 @@ aion:
       path: "figure_eight.agent:build_graph"
       name: "Figure Eight"
       version: "1.0.0"
-      description: "Ask about Figure Eight and get help with skating, scoring, controls, daily runs, duels and credits."
+      description: "Play Figure Eight with /play and ask about skating, scoring, controls, daily runs, duels and credits."
+      enabled_extensions:
+        - "https://docs.aion.to/a2a/extensions/aion/welcome-message/1.0.0"
       input_modes: ["text"]
       output_modes: ["text"]
       configuration:
@@ -18,6 +20,8 @@ aion:
           description: "Explain the rules, give control tips and credit the original developers."
           tags: ["game", "guide", "figure-8"]
           examples:
+            - "/play"
             - "How do I get back above the ice?"
             - "How do I steer on a phone?"
             - "Who made this game and where is it on GitHub?"
+            - "/github"
