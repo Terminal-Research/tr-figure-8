@@ -88,10 +88,12 @@ Keep daily seeds, goals and local progress. Use nonmusical skating effects.
 
 ### Subtask C — Serve the signed-in game from chat (status: done)
 
+- Commit ID: 934b143be95d47c74fdeccf7ba6551bbe866739c
+
 Register the game routes and resolve an interactive play link from the deployed agent.
 Test caller checks on every asset, confinement to the game directory and link availability.
 
-### Subtask D — Verify the local player experience (status: not started)
+### Subtask D — Verify the local player experience (status: done)
 
 Add repeatable Playwright checks, run the installed SDK's validation and document local and hosted use.
 

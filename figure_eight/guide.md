@@ -6,7 +6,8 @@ Game revision 66210548bf720b4b3e11c50c53b27f67e7803b65
 
 You glide continuously across the pond. Steer toward the mouse pointer or a
 finger, or turn with Left and Right or A and D. On touch screens you can choose
-drag steering in the menu. Escape or P pauses, R restarts and M toggles sound.
+drag steering in the menu. Escape or P pauses, R restarts a solo or daily run
+and M toggles sound.
 
 Cross your trail to score and open a hole. The ring shows how long the hole
 will stay open. Close a loop, turn back the other way and dive through that
