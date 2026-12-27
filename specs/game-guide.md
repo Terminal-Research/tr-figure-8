@@ -74,10 +74,12 @@ Backfill or correct only commit metadata without rewriting history.
 
 ### Subtask A — Build the discussion agent (status: done)
 
+- Commit ID: 8c2b425742b8e4a8a095fc2ae5171239525d3a3e
+
 Configure the SDK and LangGraph factory, add a repository-based guide and test per-request model choices
 and conversation handling.
 
-### Subtask B — Package the game (status: not started)
+### Subtask B — Package the game (status: done)
 
 Include only the runtime web files, identify the upstream revision and preserve the license.
 Keep daily seeds, goals and local progress. Use nonmusical skating effects.

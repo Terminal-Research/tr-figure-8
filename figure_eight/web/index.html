@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3cf97">
+<title>Figure Eight</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="series.css">
+<link rel="stylesheet" href="style.css">
+<link rel="license" href="LICENSE.txt">
+</head>
+<body class="gs" data-screen="menu">
+<canvas id="pond" role="img" tabindex="-1"></canvas>
+<div id="note" role="status" aria-live="polite"><div class="gs-hint"><b></b><span></span></div></div>
+<div id="corner"><button id="btnPause" class="gs-btn icon" type="button" data-aria="pause"></button><button class="gs-btn icon mute" type="button"></button></div>
+
+<main id="menu" class="screen"><div class="gs-card">
+  <h1 class="gs-title" data-t="title"></h1>
+  <p class="gs-tag" data-t="tagline"></p><gs-legal game="figure-eight"></gs-legal>
+  <button id="btnBlades" class="gs-btn" type="button"></button>
+  <button id="btnPlay" class="gs-btn main" type="button" data-t="play"></button>
+  <div class="gs-row"><button id="btnDuel" class="gs-btn" type="button" data-t="two"></button><button id="btnDaily" class="gs-btn" type="button" data-t="daily"></button></div>
+  <div class="gs-row"><button id="btnShelf" class="gs-btn" type="button"></button><button id="btnHelp" class="gs-btn" type="button" data-t="help"></button></div>
+  <p class="gs-note" id="today"></p>
+  <div class="gs-foot"><div class="gs-lang" role="group" data-aria="language"><button type="button" data-lang="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button></div><button class="gs-btn icon mute" type="button"></button><a class="gs-btn" href="https://github.com/JohannesRabauer/figure-eight" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+</div></main>
+
+<section id="pause" class="screen" role="dialog" aria-modal="true" aria-labelledby="pauseT"><div class="gs-card">
+  <h2 id="pauseT" class="gs-title" data-t="pause"></h2>
+  <button id="btnResume" class="gs-btn main" type="button" data-t="resume"></button>
+  <div class="gs-row"><button id="btnRestart" class="gs-btn" type="button" data-t="restart"></button><button id="btnQuit" class="gs-btn" type="button" data-t="menu"></button></div>
+  <button class="gs-btn touchonly touchmode" type="button"></button>
+  <ul id="pauseCharms" class="charms"></ul>
+  <ul id="pauseGoals" class="gs-goals"></ul>
+</div></section>
+
+<section id="help" class="screen" role="dialog" aria-modal="true" aria-labelledby="helpT"><div class="gs-card">
+  <h2 id="helpT" class="gs-title" data-t="help"></h2>
+  <ol id="steps"></ol>
+  <p class="gs-tag" id="how"></p>
+  <button class="gs-btn touchonly touchmode" type="button"></button>
+  <button id="btnHelpClose" class="gs-btn main" type="button" data-t="close"></button>
+</div></section>
+
+<section id="end" class="screen" role="dialog" aria-modal="true" aria-labelledby="endWhy"><div class="gs-card wide">
+  <button id="plate" type="button" data-aria="turnPlate"><span class="flip"><canvas width="380" height="560"></canvas><canvas width="380" height="560"></canvas></span><em id="plateSide"></em></button>
+  <div class="facts">
+    <p id="endWhy" class="gs-tag"></p>
+    <div id="endScore" class="gs-result"></div>
+    <p id="endBest" class="gs-tag"></p>
+    <p id="endNear" class="gs-note"></p>
+    <ul id="endGoals" class="gs-goals"></ul>
+    <button id="btnAgain" class="gs-btn main" type="button"></button>
+    <div class="gs-row"><button id="btnEndMenu" class="gs-btn" type="button" data-t="menu"></button><button id="btnSave" class="gs-btn" type="button" data-t="save"></button></div>
+    <button id="btnCopy" class="gs-btn" type="button" data-t="copy"></button>
+  </div>
+</div></section>
+
+<section id="shelf" class="screen" role="dialog" aria-modal="true" aria-labelledby="shelfT"><div class="gs-card wide">
+  <h2 id="shelfT" class="gs-title" data-t="goals"></h2>
+  <h3 id="bladesT" data-t="blades"></h3><div id="blades"></div>
+  <h3 id="goalsT"></h3><ul id="allGoals" class="gs-goals"></ul>
+  <h3 data-t="yourPlates"></h3><div id="plates"></div>
+  <button id="btnShelfClose" class="gs-btn main" type="button" data-t="close"></button>
+</div></section>
+<script type="module" src="game.js"></script>
+</body>
+</html>
